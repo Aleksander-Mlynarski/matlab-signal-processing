@@ -2,7 +2,7 @@
 
 Kolekcja laboratoriów z kursu **Przetwarzanie Sygnałów Cyfrowych** — implementacje w MATLAB Live Scripts, sprawozdania z wykresami i wnioskami.
 
-**Autor:** Aleksander Młynarski · AGH · grupa 5 · 2025/2026
+**Autor:** Aleksander Młynarski · AGH · 2025/2026
 
 ---
 
